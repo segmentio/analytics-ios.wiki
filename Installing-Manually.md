@@ -1,4 +1,3 @@
-
 There are two different ways to install the iOS SDK: via Cocoapods or manually by adding a `.framework` to your Xcode project. We **highly recommend** using Cocoapods, because you can create a build with specific integrations, and because it makes it easier to install and upgrade. To install via Cocoapods, check out the [iOS Quickstart](https://segment.io/docs/tutorials/quickstart-ios)!
 
 If you can't use Cocoapods, here are the steps for installing manually:
@@ -9,7 +8,7 @@ If you can't use Cocoapods, here are the steps for installing manually:
 
   3. Open your project's Build Settings, search for "Other Linker Flags" and add the flag `"-ObjC"` (without a `"-l"`) if you don't have it already.
 
-  ![iOS how add -ObjC flat to build settings](/docs/libraries/ios/images/iOS-build-settings-objc-instructions.png)
+  ![iOS how add -ObjC flat to build settings](https://i.cloudup.com/Yd41vt0QNg.png)
 
   4. Dependencies: open your project's Build Phases and add the following frameworks by copy-pasting each framework name:
 
@@ -31,7 +30,7 @@ Note: The reason for the high number of dependencies is because the static/manua
   - Will have less dependencies that need to be built!
   - Won't have to worry about configuring this!
 
-![iOS how to add a framework to a project in xcode](/docs/libraries/ios/images/iOS-framework-install-instructions.png)
+![iOS how to add a framework to a project in xcode](https://i.cloudup.com/j626lLnfM8.png)
 
 Once you've installed the framework, just import the header file:
 
