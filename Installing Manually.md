@@ -1,4 +1,4 @@
-There are two different ways to install the iOS SDK: via Cocoapods or manually by adding a `.framework` to your Xcode project. We **highly recommend** using Cocoapods, because you can create a build with specific integrations, and because it makes it easier to install and upgrade. To install via Cocoapods, check out the [iOS Quickstart](https://segment.io/docs/tutorials/quickstart-ios)!
+There are two different ways to install the iOS SDK: via Cocoapods or manually by adding a `.framework` to your Xcode project. We **highly recommend** using Cocoapods, because you can create a build with specific integrations, and because it makes it easier to install and upgrade. We see much fewer support requests for customers who install via Cocoapods. To install via Cocoapods, check out the [iOS Quickstart](https://segment.io/docs/tutorials/quickstart-ios)!
 
 If you can't use Cocoapods, here are the steps for installing manually:
 
