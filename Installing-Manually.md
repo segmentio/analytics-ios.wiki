@@ -23,7 +23,7 @@ If you can't use Cocoapods, here are the steps for installing manually:
     - libsqlite3.dylib
     - libz.dylib
     - libicucore.dylib
-
+    - libstdc++.dylib
 
 Note: The reason for the high number of dependencies is because the static/manually installed library has to include the dependencies of every bundled integration. By using Cocoapods and building specific integrations you:
 
