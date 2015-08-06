@@ -13,6 +13,8 @@ If you can't use Cocoapods, here are the steps for installing manually:
   4. Dependencies: open your project's Build Phases and add the following frameworks by copy-pasting each framework name:
 
     - Foundation.framework
+    - AVFoundation.framework
+    - CoreMedia.framework
     - CoreData.framework
     - Security.framework
     - SystemConfiguration.framework
