@@ -2,7 +2,7 @@ There are two different ways to install the iOS SDK: via Cocoapods or manually b
 
 If you can't use Cocoapods, here are the steps for installing manually:
 
-  1. Download the [latest built SDK](https://github.com/segmentio/analytics-ios/releases), and unzip the zip file.
+  1. Download the [latest built SDK](https://s3.amazonaws.com/segmentio/releases/ios/Analytics-latest-stable.zip), and unzip the zip file.
 
   2. Drag the unzipped `Analytics.framework` folder into the Frameworks section of your XCode project.
 
