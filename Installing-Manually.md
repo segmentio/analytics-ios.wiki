@@ -16,6 +16,7 @@ If you can't use Cocoapods, here are the steps for installing manually:
     - AVFoundation.framework
     - CoreMedia.framework
     - CoreData.framework
+    - CoreLocation.framework
     - Security.framework
     - SystemConfiguration.framework
     - CoreTelephony.framework
