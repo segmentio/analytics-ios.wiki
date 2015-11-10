@@ -21,7 +21,7 @@ The first command will generate a file `Segment-{Service}.podspec`. You'll need 
   * The Analytics library dependency: `s.dependency 'Analytics', '~> 3.0.1-alpha'`. Remember to specify the minimum version of the Analytics library you need.
   * Your own library dependency, e.g. :`s.dependency 'Mixpanel', '~> 2.9.0'
 
-3. Add Makefile. 
+# Add Makefile. 
 
 Copy the template below into `Makefile` at the root of your integration directory. Remember to replace `PROJECT := Segment-{Integration}` with your own integration name.
 
