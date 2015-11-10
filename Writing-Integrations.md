@@ -176,6 +176,8 @@ For example, here’s an SDK that only cares about the `identify` method.
     @end
 ```
 
+# Installation
+
 For users (or to test out your integration), you should first declare a depndency on the integration in your application Podfile.
 ```
 pod 'Analytics'
