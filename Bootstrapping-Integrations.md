@@ -2,7 +2,8 @@ iOS integrations are very flexible, you need to simply implement a few protocols
 
 Alternatively, you use this guide to bootstrap your integration in it's own repo. You use our [Mixpanel integration as an example](https://github.com/segment-integrations/analytics-ios-integration-mixpanel).
 
-1. Run `pod lib create Segment-{Service}`
+# Create the Pod
+Run `pod lib create Segment-{Service}`
 
 Replace `{Service} with your own service name, e.g. Mixpanel or Flurry.
 
@@ -12,16 +13,17 @@ Replace `{Service} with your own service name, e.g. Mixpanel or Flurry.
   * Skip view based testing.
   * Pick a three letter class prefix (for Objective C only). Ideally the same one that you are already using for your own library.
 
-2. Add dependencies to your generated Podspec.
+# Add dependencies
 
-https://cloudup.com/cHMTrZYg7DN
-
-The first command will generate a file `Segment-{Service}.podspec`. You'll need to add 2 dependencies in this file.
+The first command will generate a file `Segment-{Service}.podspec`. You'll need to add [2 dependencies](https://cloudup.com/cHMTrZYg7DN
+) in this file.
 
   * The Analytics library dependency: `s.dependency 'Analytics', '~> 3.0.1-alpha'`. Remember to specify the minimum version of the Analytics library you need.
   * Your own library dependency, e.g. :`s.dependency 'Mixpanel', '~> 2.9.0'
 
-3. Add a Makefile. Remember to replace `PROJECT := Segment-{Integration}` with your own service.
+3. Add Makefile. 
+
+Copy the template below into `Makefile` at the root of your integration directory. Remember to replace `PROJECT := Segment-{Integration}` with your own integration name.
 
 ```
 XCPRETTY := xcpretty -c && exit ${PIPESTATUS[0]}
@@ -53,8 +55,9 @@ xctest:
 .SILENT:
 ```
 
-4. Update your deployment targets for the [test app](https://cloudup.com/cClwseQd2xC) and the [integration](https://cloudup.com/c-UF8NYFBQ2) to 8.0 in Xcode.
+# Updates
+Update your deployment targets for the [test app](https://cloudup.com/cClwseQd2xC) and the [integration](https://cloudup.com/c-UF8NYFBQ2) to 8.0 in Xcode.
+Clear your [framework search paths](https://cloudup.com/cO2gyA6Rsfe).
 
-5. Clear your [framework search paths](https://cloudup.com/cO2gyA6Rsfe).
-
-6. Run `make test` or `make xctest` to verify everything is working!
+# Verify
+Run `make test` or `make xctest` to verify everything is working!
