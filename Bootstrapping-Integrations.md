@@ -5,7 +5,7 @@ Alternatively, you use this guide to bootstrap your integration in it's own repo
 # Create the Pod
 Run `pod lib create Segment-{Service}`
 
-Replace `{Service} with your own service name, e.g. Mixpanel or Flurry.
+Replace `{Service}` with your own service name, e.g. Mixpanel or Flurry.
 
   * You can select either Objective-C (recommended) or Swift. If you use Swift, be sure to document any additional steps required by users to integrate your library into their app.
   * Creating a demo app is optional, but recommended for manual testing.
