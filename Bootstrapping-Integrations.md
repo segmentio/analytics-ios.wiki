@@ -18,7 +18,7 @@ Replace `{Service} with your own service name, e.g. Mixpanel or Flurry.
 The first command will generate a file `Segment-{Service}.podspec`. You'll need to add [2 dependencies](https://cloudup.com/cHMTrZYg7DN
 ) in this file.
 
-  * The Analytics library dependency: `s.dependency 'Analytics', '~> 3.0.1-alpha'`. Remember to specify the minimum version of the Analytics library you need.
+  * The Analytics library dependency: `s.dependency 'Analytics', '~> 3.0.2-alpha'`. Remember to specify the minimum version of the Analytics library you need.
   * Your own library dependency, e.g. :`s.dependency 'Mixpanel', '~> 2.9.0'
 
 # Add Makefile. 
