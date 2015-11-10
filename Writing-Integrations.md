@@ -180,8 +180,8 @@ For example, here’s an SDK that only cares about the `identify` method.
 
 For users (or to test out your integration), you should first declare a depndency on the integration in your application Podfile.
 ```
-pod 'Analytics'
-pod 'ExampleIntegration'
+    pod 'Analytics'
+    pod 'ExampleIntegration'
 ```
 
 Then, register the factory class when you initialize the library.
@@ -189,4 +189,5 @@ Then, register the factory class when you initialize the library.
 ```
     SEGAnalyticsConfiguration *config = [SEGAnalyticsConfiguration withWriteKey:@"foo"];
     [config use:[EIExampleIntegrationFactory singleton]];
+    [SEGAnalytics setupWithConfiguration:config];
 ```
