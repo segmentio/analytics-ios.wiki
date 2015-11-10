@@ -8,6 +8,8 @@ By working on an integration contribution to Segment, you must agree to the [Seg
 
 Integrations are decoupled from our core library, hence you are to use whatever structure, IDE, build system, libraries, etc. as you wish. The only requirement is that iOS integrations are written as [CocoaPods](https://cocoapods.org/) libraries.
 
+It's recommended that you include your integration as a [CocoaPods subspec](https://guides.cocoapods.org/syntax/podspec.html#group_subspecs), so that you can develop your integration in tandem with your library.
+
 # API
 
 There are three main classes involved in writing an integration:
