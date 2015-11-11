@@ -107,41 +107,41 @@ This is the protocol that you must implement to receive events from the Segment 
     @end
 ```
 
-* `SEGMessage` Types
-These are the distinct message types, which are semantically equivalent to our [spec](https://segment.com/docs/spec/).
+* `SEGPayload` Types
+These are the distinct payload types, which are semantically equivalent to our [spec](https://segment.com/docs/spec/).
 
-They all extend from the `SEGMessage` class, which wraps the context dictionary as defined here: https://segment.com/docs/spec/common/
+They all extend from the `SEGPayload` class, which wraps the context dictionary as defined here: https://segment.com/docs/spec/common/
 
 ```
-    @interface SEGMessage: NSObject
+    @interface SEGPayload: NSObject
     @property NSDictionary* context;
     @property NSDictionary* integrations;
     @end
 ```
 ```
-    @interface SEGIdentify : SEGMessage
+    @interface SEGIdentify : SEGPayload
     @property NSDictionary* traits;
     @end
 ```
 ```
-    @interface SEGAlias : SEGMessage
+    @interface SEGAlias : SEGPayload
     @property NSString* previousId;
     @end
 ```
 ```
-    @interface SEGGroup : SEGMessage
+    @interface SEGGroup : SEGPayload
     @property NSString* groupId;
     @property NSDictionary* traits;
     @end
 ```
 ```
-    @interface SEGTrack : SEGMessage
+    @interface SEGTrack : SEGPayload
     @property NSString* event;
     @property NSDictionary* properties;
     @end
 ```
 ```
-    @interface SEGScreen : SEGMessage
+    @interface SEGScreen : SEGPayload
     @property NSString* name;
     @property NSDictionary* properties;
     @end
