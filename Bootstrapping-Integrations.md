@@ -60,4 +60,7 @@ Update your deployment targets for the [test app](https://cloudup.com/cClwseQd2x
 Clear your [framework search paths](https://cloudup.com/cO2gyA6Rsfe).
 
 # Verify
-Run `make test` or `make xctest` to verify everything is working!
+Run `make test` or `make xctest` to verify everything is working.
+
+# Add your logic!
+Now that you have your template setup, you can implement your own custom integration logic.
