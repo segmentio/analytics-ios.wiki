@@ -1,6 +1,6 @@
 iOS integrations are very flexible, you need to simply implement a few protocols and users can start using your integration. We recommend developing your integrations in tandem with your own library as a [CocoaPods subspec](https://guides.cocoapods.org/syntax/podspec.html#group_subspecs).
 
-Alternatively, you use this guide to bootstrap your integration in it's own repo. You use our [Mixpanel integration as an example](https://github.com/segment-integrations/analytics-ios-integration-mixpanel).
+Alternatively, you use this guide to bootstrap your integration in it's own repo. You see the [Mixpanel integration](https://github.com/segment-integrations/analytics-ios-integration-mixpanel) as the finished example.
 
 # Create the Pod
 Run `pod lib create Segment-{Service}`
