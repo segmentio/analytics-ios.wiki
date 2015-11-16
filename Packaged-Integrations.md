@@ -9,7 +9,7 @@ This update is an API compatible release, and the process for using our library 
 
 # Installation
 
-First, you need to install our SDK.
+First, you need to install our SDK. Use the alpha channel for now.
 
 ```ruby
 pod 'Analytics', '~> 3.0.2-alpha'
