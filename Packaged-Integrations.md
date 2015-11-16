@@ -31,7 +31,6 @@ config use:[BNCBranchIntegrationFactory instance];
 ```
 
 As you can see, bundling an integration is a 2 step process:
-
 1. Add the integration dependency.
 
 2. Register it with your configuration. 
