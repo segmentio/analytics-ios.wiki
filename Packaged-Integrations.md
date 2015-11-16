@@ -38,3 +38,31 @@ config use:[BNCBranchIntegrationFactory instance];
 # Quickstart
 
 The rest of the steps are the [same as before](https://segment.com/docs/libraries/ios/quickstart/#step-2-identify-users).
+
+# Quickstart
+
+The rest of the steps are the [same as before](https://segment.com/docs/libraries/android/quickstart/#step-4-identify-users).
+
+# Migrating from v1 or v2
+
+v3 is an API compatible release, but there are a few additional steps to bundle integrations.
+
+* Add the integration dependencies.
+```ruby
+pod `Segment-Bugsnag`
+pod `Segment-Branch`
+...
+```
+
+* Register them in your configuration when you initialize the SDK.
+
+```obj-c
+SEGAnalyticsConfiguration *config = [SEGAnalyticsConfiguration configurationWithWriteKey:@"YOUR_WRITE_KEY"];
+
+// Add any of your bundled integrations.
+config use:[SEGGoogleAnalyticsIntegrationFactory instance];
+config use:[BNCBranchIntegrationFactory instance];
+...
+
+[SEGAnalytics setupWithConfiguration:config];
+```
