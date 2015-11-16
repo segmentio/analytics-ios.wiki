@@ -1,6 +1,11 @@
 We're in the process of decoupling integrations from our main library. This lets partners host integrations themselves and eliminates the barrier of releasing independent updates to those integrations.
 
-This update is an API compatible release, and the process for using our library hasn't changed significantly.
+This update is an API compatible release, and the process for using our library hasn't changed significantly. The only change is how bundled integrations are picked up our library. Bundling an integration is a 2 step process:
+
+1. Add the integration dependency.
+
+2. Register it with your configuration. 
+
 
 # Installation
 
@@ -29,11 +34,6 @@ config use:[BNCBranchIntegrationFactory instance];
 
 [SEGAnalytics setupWithConfiguration:config];
 ```
-
-As you can see, bundling an integration is a 2 step process:
-1. Add the integration dependency.
-
-2. Register it with your configuration. 
 
 # Quickstart
 
