@@ -33,7 +33,7 @@ DESTINATION ?= "platform=iOS Simulator,name=iPhone 5"
 PROJECT := Segment-{Integration}
 XC_ARGS := -scheme $(PROJECT)-Example -workspace Example/$(PROJECT).xcworkspace -sdk $(SDK) -destination $(DESTINATION) ONLY_ACTIVE_ARCH=NO
 
-install: Example/Podfile Segment-Mixpanel.podspec
+install: Example/Podfile Segment-{Integration}
 	pod install --project-directory=Example
 
 clean:
