@@ -61,11 +61,7 @@ xctest:
 ```
 
 # Open in Xcode
-Run `open Example/Segment-{Service}.xcworkspace`
-
-# Updates
-Update your deployment targets for the [integration](https://cloudup.com/c-UF8NYFBQ2) to 8.0 in Xcode.
-Clear your [framework search paths](https://cloudup.com/cO2gyA6Rsfe).
+Run `make install && open Example/Segment-{Service}.xcworkspace`
 
 # Verify
 Run `make build xcbuild test xctest` to verify everything is working.
