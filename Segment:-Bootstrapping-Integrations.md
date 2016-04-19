@@ -60,11 +60,11 @@ xctest:
 
 ```
 
-# Open in Xcode
-Run `make install && open Example/Segment-{Service}.xcworkspace`
-
 # Verify
-Run `make build xcbuild test xctest` to verify everything is working.
+Run `make install build xcbuild test xctest` to verify everything is working.
+
+# Open in Xcode
+Run `open Example/Segment-{Service}.xcworkspace`
 
 # Add your logic!
 Now that you have your template setup, you can implement your own custom integration logic.
