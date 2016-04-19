@@ -71,3 +71,5 @@ Run `make build xcbuild test xctest` to verify everything is working.
 
 # Add your logic!
 Now that you have your template setup, you can implement your own custom integration logic.
+
+https://github.com/segmentio/analytics-ios/wiki/Writing-Integrations
