@@ -13,7 +13,7 @@ Replace `{Service}` with your own service name, e.g. Mixpanel.
 
 # Rename directory
 
-The `pop lib create` command will create a directory `Segment-{Service}`. Rename it to match our convention `mv Segment-{Service} analytics-ios-integration-{service}`
+The `pod lib create` command will create a directory `Segment-{Service}`. Rename it to match our convention `mv Segment-{Service} analytics-ios-integration-{service}`
 
 # Podspec
 
