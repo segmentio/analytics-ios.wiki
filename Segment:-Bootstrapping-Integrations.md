@@ -60,6 +60,10 @@ xctest:
 
 ```
 
+# Updates
+Update your deployment targets for the [test app](https://cloudup.com/cClwseQd2xC) and the [integration](https://cloudup.com/c-UF8NYFBQ2) to 8.0 in Xcode.
+Clear your [framework search paths](https://cloudup.com/cO2gyA6Rsfe).
+
 # Verify
 Run `make install build xcbuild test xctest` to verify everything is working.
 
